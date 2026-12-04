@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#151515"/><stop offset="1" stop-color="#070707"/>
+    </linearGradient>
+    <radialGradient id="neon" cx="50%" cy="50%" r="50%">
+      <stop stop-color="#e8482a" stop-opacity=".55"/><stop offset="1" stop-color="#e8482a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#1a1a1a"/><stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#wall)"/>
+  <rect y="560" width="1200" height="240" fill="url(#floor)"/>
+  <path d="M0 560 H1200" stroke="#3a3a3a" stroke-width="2"/>
+
+  <!-- neon glow -->
+  <ellipse cx="600" cy="180" rx="330" ry="150" fill="url(#neon)"/>
+  <g stroke="#ff5a35" stroke-width="6" stroke-linecap="round" fill="none" opacity=".9">
+    <path d="M486 150 V214 M486 182 H530 M530 150 V214"/>
+    <path d="M556 214 V150 L584 190 L612 150 V214"/>
+    <path d="M640 150 V214 M640 150 H684 M662 150 V214"/>
+    <path d="M708 150 V214 M708 182 L748 182"/>
+  </g>
+  <g stroke="#ffb199" stroke-width="1.2" fill="none" opacity=".7">
+    <path d="M482 146 V218 M482 178 H534 M552 218 V146 L584 188 L616 146 V218
+             M636 146 V218 M636 146 H688 M664 146 V218 M704 146 V218 M704 178 H752"/>
+  </g>
+
+  <!-- framed flash art -->
+  <g fill="#0b0b0b" stroke="#777" stroke-width="2">
+    <rect x="70" y="90" width="180" height="250"/>
+    <rect x="300" y="110" width="150" height="210"/>
+    <rect x="770" y="100" width="160" height="230"/>
+    <rect x="980" y="90" width="150" height="250"/>
+  </g>
+  <g stroke="#c9c9c9" fill="none" stroke-width="1.4" opacity=".8">
+    <!-- frame 1: snake circle -->
+    <circle cx="160" cy="215" r="64"/><circle cx="160" cy="215" r="48" stroke-dasharray="2 6"/>
+    <path d="M160 168 C210 180 210 240 160 258 C110 240 110 180 160 168 Z"/>
+    <path d="M160 168 L152 152 M160 168 L168 152"/>
+    <path d="M132 196 Q142 186 152 196 M168 196 Q178 186 188 196"/>
+    <!-- frame 2: moon -->
+    <path d="M375 160 A40 40 0 1 0 410 220 A32 32 0 1 1 375 160 Z"/>
+    <path d="M375 245 V270 M360 258 H390"/>
+    <!-- frame 3: dagger -->
+    <path d="M850 140 L860 200 L850 260 L840 200 Z"/>
+    <path d="M815 210 H885 M850 210 V285"/>
+    <!-- frame 4: moth -->
+    <path d="M1055 180 C1020 140 990 180 1020 215 C990 250 1020 280 1055 235 C1090 280 1120 250 1090 215 C1120 180 1090 140 1055 180 Z"/>
+    <path d="M1055 160 V260 M1044 175 L1034 150 M1066 175 L1076 150"/>
+  </g>
+
+  <!-- tattoo chair -->
+  <g>
+    <path d="M450 690 L470 560 L730 560 L750 690 Z" fill="#101010" stroke="#4a4a4a" stroke-width="2"/>
+    <path d="M470 560 Q600 520 730 560" fill="#141414" stroke="#555" stroke-width="2"/>
+    <path d="M490 560 V690 M710 560 V690" stroke="#333" stroke-width="2"/>
+    <path d="M540 690 V740 M660 690 V740" stroke="#3a3a3a" stroke-width="8"/>
+    <path d="M430 690 H770" stroke="#2a2a2a" stroke-width="12"/>
+  </g>
+
+  <!-- tray + lamp -->
+  <g stroke="#6a6a6a" stroke-width="2" fill="#111">
+    <rect x="790" y="470" width="140" height="10"/>
+    <path d="M800 480 V690 M920 480 V690"/>
+    <path d="M860 470 V380" stroke-width="3"/>
+    <path d="M820 380 Q860 340 900 380 Z" fill="#1c1c1c"/>
+  </g>
+  <ellipse cx="860" cy="430" rx="150" ry="170" fill="url(#neon)" opacity=".12"/>
+
+  <!-- subtle haze -->
+  <ellipse cx="600" cy="620" rx="560" ry="110" fill="#fff" opacity=".035"/>
+</svg>

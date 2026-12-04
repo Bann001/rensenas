@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="skin3" cx="50%" cy="45%" r="70%">
+      <stop stop-color="#2a2624"/><stop offset="1" stop-color="#0a0909"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#skin3)"/>
+  <g fill="none" stroke="#e4e0da" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="300" cy="300" r="215" stroke-width="1" stroke-opacity=".22"/>
+    <circle cx="300" cy="300" r="198" stroke-width=".8" stroke-opacity=".2" stroke-dasharray="2 7"/>
+    <!-- wings -->
+    <path d="M300 250 C258 176 188 152 148 196 C118 230 150 262 190 268 C142 268 120 300 146 330 C174 362 236 350 280 306 Z" fill="#dedad2" fill-opacity=".12" stroke-width="1.8"/>
+    <path d="M300 250 C342 176 412 152 452 196 C482 230 450 262 410 268 C458 268 480 300 454 330 C426 362 364 350 320 306 Z" fill="#dedad2" fill-opacity=".12" stroke-width="1.8"/>
+    <!-- wing veins -->
+    <g stroke-width="1" stroke-opacity=".55">
+      <path d="M300 252 C258 220 212 194 166 200"/>
+      <path d="M300 258 C254 248 210 248 168 254"/>
+      <path d="M300 264 C256 280 220 300 168 312"/>
+      <path d="M300 252 C342 220 388 194 434 200"/>
+      <path d="M300 258 C346 248 390 248 432 254"/>
+      <path d="M300 264 C344 280 380 300 432 312"/>
+    </g>
+    <!-- lower wings -->
+    <path d="M292 306 C250 330 220 372 244 404 C262 428 288 406 300 372 Z" fill="#dedad2" fill-opacity=".1" stroke-width="1.4"/>
+    <path d="M308 306 C350 330 380 372 356 404 C338 428 312 406 300 372 Z" fill="#dedad2" fill-opacity=".1" stroke-width="1.4"/>
+    <!-- body -->
+    <path d="M300 196 C288 196 282 214 284 236 L288 316 C290 352 296 380 300 402 C304 380 310 352 312 316 L316 236 C318 214 312 196 300 196 Z" fill="#1a1816" stroke-width="1.6"/>
+    <path d="M300 206 V392" stroke-width=".9" stroke-opacity=".4"/>
+    <path d="M288 260 H312 M288 286 H312 M289 312 H311 M292 338 H308" stroke-width=".8" stroke-opacity=".35"/>
+    <!-- antennae -->
+    <path d="M294 198 C282 170 266 154 246 146 C252 166 266 184 290 202"/>
+    <path d="M306 198 C318 170 334 154 354 146 C348 166 334 184 310 202"/>
+    <circle cx="246" cy="146" r="3" fill="#dedad2" stroke="none"/>
+    <circle cx="354" cy="146" r="3" fill="#dedad2" stroke="none"/>
+    <!-- eyes -->
+    <circle cx="291" cy="222" r="4" fill="#111" stroke-width="1"/>
+    <circle cx="309" cy="222" r="4" fill="#111" stroke-width="1"/>
+  </g>
+  <g fill="#dedad2" opacity=".75">
+    <path d="M300 72 L303 86 L317 89 L303 92 L300 106 L297 92 L283 89 L297 86 Z"/>
+    <path d="M120 410 L123 420 L133 423 L123 426 L120 436 L117 426 L107 423 L117 420 Z"/>
+    <path d="M480 410 L483 420 L493 423 L483 426 L480 436 L477 426 L467 423 L477 420 Z"/>
+  </g>
+</svg>

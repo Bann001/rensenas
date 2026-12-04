@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" fill="none">
+  <defs>
+    <linearGradient id="steel" x1="380" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2c2c2c"/>
+      <stop offset=".35" stop-color="#e6e6e6"/>
+      <stop offset=".62" stop-color="#8d8d8d"/>
+      <stop offset="1" stop-color="#262626"/>
+    </linearGradient>
+    <linearGradient id="snakeFront" x1="270" y1="0" x2="530" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5c5c5c"/>
+      <stop offset=".45" stop-color="#dcdcdc"/>
+      <stop offset="1" stop-color="#6d6d6d"/>
+    </linearGradient>
+    <linearGradient id="snakeBack" x1="270" y1="0" x2="530" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1f1f1f"/>
+      <stop offset=".5" stop-color="#5a5a5a"/>
+      <stop offset="1" stop-color="#1c1c1c"/>
+    </linearGradient>
+    <pattern id="scales" width="16" height="11" patternUnits="userSpaceOnUse">
+      <path d="M0 11 A8 8 0 0 1 16 11" stroke="#fff" stroke-opacity=".28" stroke-width="1"/>
+      <path d="M-8 5.5 A8 8 0 0 1 8 5.5" stroke="#fff" stroke-opacity=".16" stroke-width=".9"/>
+      <path d="M8 5.5 A8 8 0 0 1 24 5.5" stroke="#fff" stroke-opacity=".16" stroke-width=".9"/>
+    </pattern>
+    <radialGradient id="halo" cx="50%" cy="42%" r="55%">
+      <stop stop-color="#fff" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- soft halo -->
+  <ellipse cx="400" cy="470" rx="300" ry="390" fill="url(#halo)"/>
+
+  <!-- ===== sacred geometry frame ===== -->
+  <g stroke="#d6d6d6" fill="none">
+    <circle cx="400" cy="480" r="252" stroke-width=".9" stroke-opacity=".5"/>
+    <circle cx="400" cy="480" r="228" stroke-width=".7" stroke-opacity=".3" stroke-dasharray="2 7"/>
+    <circle cx="400" cy="480" r="176" stroke-width=".7" stroke-opacity=".4"/>
+    <circle cx="400" cy="480" r="120" stroke-width=".6" stroke-opacity=".22"/>
+    <ellipse cx="400" cy="480" rx="252" ry="300" stroke-width=".6" stroke-opacity=".28"/>
+    <ellipse cx="400" cy="480" rx="300" ry="252" stroke-width=".6" stroke-opacity=".28"/>
+    <path d="M400 228 L596 600 L204 600 Z" stroke-width=".7" stroke-opacity=".3"/>
+    <path d="M400 732 L204 360 L596 360 Z" stroke-width=".7" stroke-opacity=".3"/>
+    <path d="M148 480 H652" stroke-width=".6" stroke-opacity=".28"/>
+    <path d="M400 180 V780" stroke-width=".6" stroke-opacity=".18"/>
+    <path d="M232 312 L568 648 M568 312 L232 648" stroke-width=".5" stroke-opacity=".18"/>
+  </g>
+
+  <!-- radial ticks -->
+  <g stroke="#cfcfcf" stroke-opacity=".35" stroke-width=".8">
+    <path d="M400 214 V232 M400 728 V746 M134 480 H152 M648 480 H666"/>
+    <path d="M206 286 L219 299 M581 661 L594 674 M594 286 L581 299 M219 661 L206 674"/>
+  </g>
+  <g fill="#e6e6e6" fill-opacity=".7">
+    <circle cx="400" cy="228" r="2.4"/><circle cx="400" cy="732" r="2.4"/>
+    <circle cx="148" cy="480" r="2.4"/><circle cx="652" cy="480" r="2.4"/>
+    <circle cx="232" cy="312" r="2"/><circle cx="568" cy="648" r="2"/>
+    <circle cx="568" cy="312" r="2"/><circle cx="232" cy="648" r="2"/>
+  </g>
+
+  <!-- crosshairs -->
+  <g stroke="#d0d0d0" stroke-opacity=".55" stroke-width=".8" fill="none">
+    <circle cx="118" cy="500" r="13"/><circle cx="118" cy="500" r="3" fill="#d0d0d0"/>
+    <path d="M90 500 H146 M118 472 V528"/>
+    <circle cx="682" cy="500" r="13"/><circle cx="682" cy="500" r="3" fill="#d0d0d0"/>
+    <path d="M654 500 H710 M682 472 V528"/>
+  </g>
+
+  <!-- stars -->
+  <g fill="#e8e8e8" fill-opacity=".8">
+    <path d="M400 74 L403 88 L417 91 L403 94 L400 108 L397 94 L383 91 L397 88 Z"/>
+    <path d="M258 206 L260 214 L268 216 L260 218 L258 226 L256 218 L248 216 L256 214 Z"/>
+    <path d="M548 220 L550 228 L558 230 L550 232 L548 240 L546 232 L538 230 L546 228 Z"/>
+    <path d="M186 660 L188 668 L196 670 L188 672 L186 680 L184 672 L176 670 L184 668 Z"/>
+    <path d="M614 656 L616 664 L624 666 L616 668 L614 676 L612 668 L604 666 L612 664 Z"/>
+  </g>
+
+  <!-- ===== sword / spear ===== -->
+  <g>
+    <!-- shaft -->
+    <path d="M400 108 V870" stroke="url(#steel)" stroke-width="9"/>
+    <path d="M396.5 120 V862" stroke="#f0f0f0" stroke-opacity=".45" stroke-width="1.2"/>
+    <!-- blade -->
+    <path d="M400 50 C412 84 416 112 409 140 L400 158 L391 140 C384 112 388 84 400 50 Z" fill="url(#steel)" stroke="#e2e2e2" stroke-width="1"/>
+    <path d="M400 66 V146" stroke="#fff" stroke-opacity=".55" stroke-width="1"/>
+    <!-- moon above blade -->
+    <path d="M400 168 A30 30 0 1 0 428 212 A24 24 0 1 1 400 168 Z" fill="#e2e2e2" fill-opacity=".85"/>
+    <!-- crossguard -->
+    <path d="M352 806 L378 816 L400 812 L422 816 L448 806 L440 826 L400 834 L360 826 Z" fill="url(#steel)" stroke="#d8d8d8" stroke-width="1"/>
+    <path d="M358 810 L352 798 M442 810 L448 798" stroke="#d0d0d0" stroke-width="1.4"/>
+    <!-- pommel -->
+    <circle cx="400" cy="852" r="11" fill="#111" stroke="#d8d8d8" stroke-width="1.4"/>
+    <circle cx="400" cy="852" r="4" fill="#d8d8d8"/>
+    <!-- bottom point -->
+    <path d="M400 864 L409 898 L400 952 L391 898 Z" fill="url(#steel)" stroke="#d8d8d8" stroke-width="1"/>
+  </g>
+
+  <!-- ===== serpent : back coils (behind sword already drawn? drawn after sword, so mask center) ===== -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M400 300 C300 306 268 352 296 390 C318 420 366 422 400 410" stroke="#141414" stroke-width="40"/>
+    <path d="M400 300 C300 306 268 352 296 390 C318 420 366 422 400 410" stroke="url(#snakeBack)" stroke-width="34"/>
+    <path d="M400 300 C300 306 268 352 296 390 C318 420 366 422 400 410" stroke="url(#scales)" stroke-width="34"/>
+
+    <path d="M400 484 C286 492 262 546 296 584 C322 614 370 616 400 604" stroke="#141414" stroke-width="42"/>
+    <path d="M400 484 C286 492 262 546 296 584 C322 614 370 616 400 604" stroke="url(#snakeBack)" stroke-width="36"/>
+    <path d="M400 484 C286 492 262 546 296 584 C322 614 370 616 400 604" stroke="url(#scales)" stroke-width="36"/>
+
+    <path d="M400 676 C290 684 268 734 300 770 C324 796 368 796 400 786" stroke="#141414" stroke-width="38"/>
+    <path d="M400 676 C290 684 268 734 300 770 C324 796 368 796 400 786" stroke="url(#snakeBack)" stroke-width="32"/>
+    <path d="M400 676 C290 684 268 734 300 770 C324 796 368 796 400 786" stroke="url(#scales)" stroke-width="32"/>
+  </g>
+
+  <!-- ===== serpent : front coils ===== -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M400 396 C518 402 542 456 508 494 C482 524 436 524 400 514" stroke="#141414" stroke-width="44"/>
+    <path d="M400 396 C518 402 542 456 508 494 C482 524 436 524 400 514" stroke="url(#snakeFront)" stroke-width="38"/>
+    <path d="M400 396 C518 402 542 456 508 494 C482 524 436 524 400 514" stroke="url(#scales)" stroke-width="38"/>
+
+    <path d="M400 590 C516 598 540 650 506 688 C480 718 436 718 400 708" stroke="#141414" stroke-width="42"/>
+    <path d="M400 590 C516 598 540 650 506 688 C480 718 436 718 400 708" stroke="url(#snakeFront)" stroke-width="36"/>
+    <path d="M400 590 C516 598 540 650 506 688 C480 718 436 718 400 708" stroke="url(#scales)" stroke-width="36"/>
+
+    <path d="M400 782 C494 790 516 830 482 858 C462 874 430 874 400 866" stroke="#141414" stroke-width="36"/>
+    <path d="M400 782 C494 790 516 830 482 858 C462 874 430 874 400 866" stroke="url(#snakeFront)" stroke-width="30"/>
+    <path d="M400 782 C494 790 516 830 482 858 C462 874 430 874 400 866" stroke="url(#scales)" stroke-width="30"/>
+  </g>
+
+  <!-- belly highlight lines -->
+  <g stroke="#fff" stroke-opacity=".22" stroke-width="1.2" fill="none" stroke-linecap="round">
+    <path d="M404 402 C500 410 524 456 494 490"/>
+    <path d="M404 596 C500 604 522 648 492 684"/>
+    <path d="M404 788 C480 796 500 828 474 852"/>
+  </g>
+
+  <!-- ===== serpent head ===== -->
+  <g>
+    <path d="M404 304 C386 288 360 274 334 270 C308 266 286 276 280 292 C276 304 288 312 306 312 C322 312 334 306 344 314 C360 326 388 322 406 310 Z" fill="#171717" stroke="#d6d6d6" stroke-width="1.6"/>
+    <path d="M404 304 C386 288 360 274 334 270 C308 266 286 276 280 292 C276 304 288 312 306 312 C322 312 334 306 344 314 C360 326 388 322 406 310 Z" fill="url(#snakeFront)" fill-opacity=".55"/>
+    <path d="M286 292 C308 298 332 298 352 294" stroke="#0d0d0d" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M288 298 C310 306 334 306 354 300" stroke="#e8e8e8" stroke-opacity=".6" stroke-width="1"/>
+    <path d="M306 280 C312 274 322 274 328 280" stroke="#d8d8d8" stroke-width="1.4"/>
+    <circle cx="317" cy="283" r="4.6" fill="#0b0b0b" stroke="#e8e8e8" stroke-width="1.2"/>
+    <circle cx="319" cy="281.5" r="1.3" fill="#fff"/>
+    <circle cx="291" cy="286" r="1.5" fill="#111"/>
+    <path d="M334 270 C350 258 372 260 384 274 C372 276 356 276 344 282" fill="#1a1a1a" stroke="#cfcfcf" stroke-width="1.2"/>
+    <path d="M342 316 C356 328 380 326 396 314" stroke="#d8d8d8" stroke-opacity=".7" stroke-width="1"/>
+    <g stroke="#fff" stroke-opacity=".25" stroke-width=".9" fill="none">
+      <path d="M350 278 Q360 286 352 296"/><path d="M362 276 Q372 284 364 294"/>
+      <path d="M374 278 Q384 286 376 296"/><path d="M386 282 Q394 290 388 300"/>
+    </g>
+    <!-- tongue -->
+    <path d="M282 301 C268 302 258 308 250 316 M250 316 L244 312 M250 316 L244 320" stroke="#cfcfcf" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+
+  <!-- tail tip -->
+  <path d="M400 866 C390 884 388 906 400 926 C412 906 410 884 400 866 Z" fill="#1a1a1a" stroke="#d8d8d8" stroke-width="1.2"/>
+
+  <!-- fine orbital accents -->
+  <g stroke="#e0e0e0" stroke-opacity=".35" stroke-width=".7" fill="none">
+    <circle cx="400" cy="480" r="286" stroke-dasharray="1 12"/>
+    <path d="M400 194 V204 M400 756 V766 M114 480 H124 M676 480 H686"/>
+  </g>
+</svg>

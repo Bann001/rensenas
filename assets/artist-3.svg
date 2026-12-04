@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <radialGradient id="bg3" cx="48%" cy="34%" r="80%">
+      <stop stop-color="#2c2c2c"/><stop offset="1" stop-color="#070707"/>
+    </radialGradient>
+    <linearGradient id="skin3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#868686"/><stop offset="1" stop-color="#333"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg3)"/>
+  <path d="M54 750 C70 604 150 556 238 540 L362 540 C450 556 530 604 546 750 Z" fill="#0d0d0d" stroke="#4a4a4a" stroke-width="2"/>
+  <path d="M238 540 L238 494 L362 494 L362 540 Z" fill="url(#skin3)" stroke="#555" stroke-width="1.5"/>
+  <!-- long hair behind -->
+  <path d="M300 128 C216 128 186 194 192 286 C196 352 206 430 216 520 L246 520 C232 430 224 350 226 288 C230 206 254 164 300 164 C346 164 370 206 374 288 C376 350 368 430 354 520 L384 520 C394 430 404 352 408 286 C414 194 384 128 300 128 Z" fill="#0a0a0a"/>
+  <!-- head -->
+  <path d="M300 146 C366 146 396 198 392 270 C390 334 356 396 300 412 C244 396 210 334 208 270 C204 198 234 146 300 146 Z" fill="url(#skin3)" stroke="#666" stroke-width="1.5"/>
+  <!-- top hair swept -->
+  <path d="M300 136 C232 136 200 184 204 242 C222 212 244 198 266 194 C252 172 270 156 300 156 C334 156 350 176 340 198 C362 204 382 220 394 246 C400 186 368 136 300 136 Z" fill="#0a0a0a"/>
+  <!-- eyes -->
+  <path d="M234 266 Q254 254 274 266" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M326 266 Q346 254 366 266" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="254" cy="268" r="5" fill="#0c0c0c"/><circle cx="346" cy="268" r="5" fill="#0c0c0c"/>
+  <g stroke="#111" stroke-width="2" fill="none" opacity=".8">
+    <path d="M232 242 Q254 234 278 244 M322 244 Q346 234 368 242"/>
+    <path d="M300 272 C294 292 290 300 296 308 Q304 314 312 308"/>
+  </g>
+  <!-- moustache -->
+  <path d="M300 340 C286 330 268 330 258 340 C270 350 286 350 300 342 C314 350 330 350 342 340 C332 330 314 330 300 340 Z" fill="#111"/>
+  <path d="M282 356 Q300 364 318 356" stroke="#777" stroke-width="1.2" fill="none"/>
+  <!-- hair strands -->
+  <g stroke="#5a5a5a" stroke-width="1" fill="none" opacity=".6">
+    <path d="M212 260 C206 340 212 420 220 500 M228 250 C222 336 228 418 236 500"/>
+    <path d="M388 260 C394 340 388 420 380 500 M372 250 C378 336 372 418 364 500"/>
+  </g>
+  <!-- heavily tattooed arms -->
+  <g stroke="#d0d0d0" stroke-width="1.1" fill="none" opacity=".55">
+    <path d="M90 720 C104 676 128 644 154 626 M98 728 C112 684 136 654 162 636"/>
+    <path d="M510 720 C496 676 472 644 446 626 M502 728 C488 684 464 654 438 636"/>
+    <path d="M120 680 L136 662 L152 680 L136 698 Z M480 680 L464 662 L448 680 L464 698 Z"/>
+    <circle cx="136" cy="730" r="12"/><circle cx="464" cy="730" r="12"/>
+    <path d="M124 730 H148 M136 718 V742 M452 730 H476 M464 718 V742"/>
+    <path d="M168 630 C182 618 196 620 204 632 M432 630 C418 618 404 620 396 632"/>
+  </g>
+</svg>

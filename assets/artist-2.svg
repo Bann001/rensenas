@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="600" height="750">
+  <defs>
+    <radialGradient id="bg2" cx="58%" cy="36%" r="78%">
+      <stop stop-color="#303030"/><stop offset="1" stop-color="#080808"/>
+    </radialGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9a9a9a"/><stop offset="1" stop-color="#424242"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="750" fill="url(#bg2)"/>
+  <!-- shoulders -->
+  <path d="M50 750 C64 606 148 558 236 542 L364 542 C452 558 536 606 550 750 Z" fill="#0d0d0d" stroke="#4a4a4a" stroke-width="2"/>
+  <path d="M236 542 L236 496 L364 496 L364 542 Z" fill="url(#skin2)" stroke="#555" stroke-width="1.5"/>
+  <!-- hair back -->
+  <path d="M300 132 C224 132 190 190 198 274 C202 330 220 374 230 410 L370 410 C380 374 398 330 402 274 C410 190 376 132 300 132 Z" fill="#0b0b0b"/>
+  <!-- head -->
+  <path d="M300 150 C368 150 398 202 394 274 C392 338 356 400 300 416 C244 400 208 338 206 274 C202 202 232 150 300 150 Z" fill="url(#skin2)" stroke="#666" stroke-width="1.5"/>
+  <!-- fringe -->
+  <path d="M300 142 C236 142 204 184 206 236 C222 214 240 204 258 202 C250 182 266 166 292 166 C320 166 338 182 334 204 C356 208 376 220 392 240 C396 186 364 142 300 142 Z" fill="#0b0b0b"/>
+  <!-- tied bun -->
+  <circle cx="402" cy="176" r="34" fill="#0b0b0b" stroke="#333" stroke-width="1.5"/>
+  <path d="M382 156 Q412 150 426 172 M386 190 Q412 202 430 184" stroke="#444" stroke-width="1.2" fill="none"/>
+  <!-- eyes -->
+  <path d="M232 268 Q254 256 274 268" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M326 268 Q346 256 368 268" stroke="#111" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="253" cy="270" r="5" fill="#0c0c0c"/><circle cx="347" cy="270" r="5" fill="#0c0c0c"/>
+  <g stroke="#111" stroke-width="2" fill="none" opacity=".8">
+    <path d="M230 244 Q254 236 278 246 M322 246 Q346 236 370 244"/>
+    <path d="M300 274 C294 294 290 302 296 310 Q304 316 312 310"/>
+  </g>
+  <!-- lips -->
+  <path d="M278 352 Q300 344 322 352 Q300 366 278 352 Z" fill="#2a2a2a" stroke="#777" stroke-width="1"/>
+  <path d="M278 352 Q300 358 322 352" stroke="#c9c9c9" stroke-width=".9" fill="none"/>
+  <!-- nose ring -->
+  <path d="M314 310 A7 7 0 1 1 322 318" stroke="#d8d8d8" stroke-width="2" fill="none"/>
+  <!-- fine-line tattoo on neck + arms -->
+  <g stroke="#d0d0d0" stroke-width="1.1" fill="none" opacity=".6">
+    <path d="M252 500 C248 522 244 538 236 552 M266 500 C262 524 256 542 248 558"/>
+    <path d="M104 700 C118 662 140 638 162 626 M112 706 C126 670 146 648 168 634"/>
+    <path d="M496 700 C482 662 460 638 438 626 M488 706 C474 670 454 648 432 634"/>
+    <path d="M140 650 L154 636 L168 650 L154 664 Z M460 650 L446 636 L432 650 L446 664 Z"/>
+    <circle cx="140" cy="700" r="9"/><path d="M131 700 H149 M140 691 V709"/>
+  </g>
+</svg>
