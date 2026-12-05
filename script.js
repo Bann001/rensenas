@@ -1,5 +1,5 @@
 /* =========================================================
-   WHANGOD® — interactions
+   RTS Tattoo Studio — interactions
    ========================================================= */
 
 const header = document.getElementById('siteHeader');
