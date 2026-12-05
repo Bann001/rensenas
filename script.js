@@ -143,5 +143,54 @@ document.querySelectorAll('[data-close]').forEach(btn => {
   });
 });
 
+/* ---------- gallery filters + lightbox ---------- */
+const galleryItems = [...document.querySelectorAll('.gallery__item')];
+const filters = [...document.querySelectorAll('.filter')];
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = document.getElementById('lightboxImg');
+const lightboxTitle = document.getElementById('lightboxTitle');
+const lightboxCategory = document.getElementById('lightboxCategory');
+let visibleItems = [...galleryItems];
+let lightboxIndex = 0;
+
+const renderLightbox = () => {
+  const item = visibleItems[lightboxIndex];
+  if (!item) return;
+  lightboxImg.src = item.dataset.src;
+  lightboxImg.alt = item.querySelector('img').alt;
+  lightboxTitle.textContent = item.dataset.title;
+  lightboxCategory.textContent = item.dataset.category;
+};
+
+filters.forEach(btn => btn.addEventListener('click', () => {
+  const tag = btn.dataset.filter;
+  filters.forEach(f => f.classList.toggle('is-active', f === btn));
+  visibleItems = galleryItems.filter(item => tag === 'all' || item.dataset.tags.split(' ').includes(tag));
+  galleryItems.forEach(item => { item.hidden = !visibleItems.includes(item); });
+}));
+
+galleryItems.forEach(item => item.addEventListener('click', () => {
+  visibleItems = galleryItems.filter(el => !el.hidden);
+  lightboxIndex = visibleItems.indexOf(item);
+  renderLightbox();
+  lightbox.showModal();
+}));
+
+const stepLightbox = (dir) => {
+  if (!visibleItems.length) return;
+  lightboxIndex = (lightboxIndex + dir + visibleItems.length) % visibleItems.length;
+  renderLightbox();
+};
+
+document.querySelector('[data-lightbox-prev]').addEventListener('click', () => stepLightbox(-1));
+document.querySelector('[data-lightbox-next]').addEventListener('click', () => stepLightbox(1));
+document.querySelectorAll('[data-lightbox-close]').forEach(btn => btn.addEventListener('click', () => lightbox.close()));
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.close(); });
+document.addEventListener('keydown', (e) => {
+  if (!lightbox.open) return;
+  if (e.key === 'ArrowLeft') stepLightbox(-1);
+  if (e.key === 'ArrowRight') stepLightbox(1);
+});
+
 /* ---------- footer year ---------- */
 document.getElementById('year').textContent = new Date().getFullYear();
